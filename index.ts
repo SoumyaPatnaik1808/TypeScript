@@ -1,0 +1,1 @@
+var a =12; // TypeScript is similar as JavaScript
